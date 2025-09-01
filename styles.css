@@ -1,0 +1,19 @@
+.Top {display: flex;
+background-color: #1F2937;
+justify-content: center;
+align-items: center;
+padding: 5%; padding-top: 0%;
+}
+
+.header {display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #1F2937;
+padding-left: 5%; padding-right: 5%;
+}
+
+li {display: inline;
+gap: 5px;
+padding: 5px}
+
+.image {display: flex; width: auto; height: 40%; padding: 5%; padding-right: 0;}
